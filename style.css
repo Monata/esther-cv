@@ -1,0 +1,108 @@
+/*
+Theme Name: Esther Hyhlíková — CV & Portfolio
+Description: The WordPress edition of Esther's CV and creative portfolio.
+Version: 1.0.0
+Requires at least: 6.5
+Requires PHP: 7.4
+Text Domain: esther-cv
+*/
+
+@font-face {
+  font-family: "Space Grotesk";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("fonts/space-grotesk-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Space Grotesk";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("fonts/space-grotesk-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* The original section, card, and animation rules are shared with the static site. */
+.section.tone-pink { background-color: var(--pink); }
+.section.tone-lavender { background-color: var(--lavender); }
+.section.tone-green { background-color: var(--green); }
+.section.tone-gray { background-color: var(--gray); }
+
+p.cv-label { margin: 0; font-size: inherit; font-weight: inherit; }
+p.cv-label.small { font-size: 12px; }
+.section[id] { scroll-margin-top: 70px; }
+.hero-meta, .meta-line > * { min-width: 0; }
+.meta-line > .small { flex-shrink: 0; }
+.cv-email a { overflow-wrap: anywhere; }
+.footer .section-note { color: #c5c5c5; }
+.cv-copyright { margin-top: 24px; }
+
+.portfolio-card h4 a, .list-item li a {
+  border-bottom: 1px solid currentColor;
+  padding-bottom: 2px;
+}
+
+.wp-block-buttons .wp-block-button__link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  padding: 12px 24px;
+  font: inherit;
+  font-size: 12px;
+  line-height: inherit;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: inherit;
+  background: transparent;
+}
+
+.title-block > .wp-block-buttons .wp-block-button,
+.column > .wp-block-buttons .wp-block-button { width: 100%; }
+
+.wp-block-buttons .cv-text-link .wp-block-button__link {
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  padding: 0 0 2px;
+  font-size: 14px;
+  letter-spacing: 0.02em;
+  text-transform: none;
+}
+
+.skip-link {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.skip-link:focus {
+  position: fixed;
+  inset: 8px auto auto 8px;
+  z-index: 100001;
+  width: auto;
+  height: auto;
+  padding: 12px;
+  background: var(--paper);
+  clip-path: none;
+}
+:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.admin-bar .site-header { top: var(--wp-admin--admin-bar--height, 32px); }
+.admin-bar .section[id] { scroll-margin-top: 110px; }
+
+@media (max-width: 640px) {
+  .section[id] { scroll-margin-top: 145px; }
+  .admin-bar .section[id] { scroll-margin-top: 180px; }
+}
+@media (max-width: 600px) {
+  .admin-bar .site-header { top: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .fish-track { left: 0; }
+}
