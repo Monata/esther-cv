@@ -1,0 +1,32 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "landingPage": "/",
+  "login": true,
+  "siteOptions": {
+    "blogname": "Esther Hyhlíková",
+    "blogdescription": "CV & Portfolio",
+    "permalink_structure": "/%postname%/"
+  },
+  "steps": [
+    {
+      "step": "installTheme",
+      "themeData": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/Monata/esther-cv/wordpress-conversion/downloads/esther-cv.zip",
+        "caption": "Loading Esther’s CV theme"
+      },
+      "options": { "activate": true, "targetFolderName": "esther-cv" }
+    },
+    {
+      "step": "importWxr",
+      "file": {
+        "resource": "vfs",
+        "path": "/wordpress/wp-content/themes/esther-cv/esther-cv.xml"
+      }
+    },
+    {
+      "step": "runPHP",
+      "code": "<?php require '/wordpress/wp-load.php'; foreach (array('cv', 'portfolio') as $slug) { $page = get_page_by_path($slug); if (!$page) { throw new Exception('Missing imported page: ' . $slug); } wp_publish_post($page); } update_option('page_on_front', get_page_by_path('cv')->ID); update_option('show_on_front', 'page'); flush_rewrite_rules(false);"
+    }
+  ]
+}

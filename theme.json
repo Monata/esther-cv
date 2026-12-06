@@ -1,0 +1,18 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.5/theme.json",
+  "version": 2,
+  "settings": {
+    "layout": { "contentSize": "1120px", "wideSize": "100%" },
+    "spacing": { "blockGap": null },
+    "color": {
+      "palette": [
+        { "name": "Ink", "slug": "ink", "color": "#0a0a0a" },
+        { "name": "Paper", "slug": "paper", "color": "#ffffff" },
+        { "name": "Pink", "slug": "pink", "color": "#ffd8d9" },
+        { "name": "Lavender", "slug": "lavender", "color": "#d8c4ff" },
+        { "name": "Green", "slug": "green", "color": "#e7fad4" },
+        { "name": "Gray", "slug": "gray", "color": "#f5f5f5" }
+      ]
+    }
+  }
+}

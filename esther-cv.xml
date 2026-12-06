@@ -1,0 +1,1356 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wp="http://wordpress.org/export/1.2/" version="2.0">
+  <channel>
+    <title>Esther Hyhlíková</title>
+    <link>https://www.estherhyhlikova.cv</link>
+    <description>CV and portfolio</description>
+    <language>en</language>
+    <wp:wxr_version>1.2</wp:wxr_version>
+    <wp:base_site_url>https://www.estherhyhlikova.cv</wp:base_site_url>
+    <wp:base_blog_url>https://www.estherhyhlikova.cv</wp:base_blog_url>
+    <wp:author>
+      <wp:author_id>1</wp:author_id>
+      <wp:author_login>cv-editor</wp:author_login>
+      <wp:author_email></wp:author_email>
+      <wp:author_display_name>CV editor</wp:author_display_name>
+      <wp:author_first_name></wp:author_first_name>
+      <wp:author_last_name></wp:author_last_name>
+    </wp:author>
+    <item>
+      <title>CV</title>
+      <link>https://www.estherhyhlikova.cv/index.html</link>
+      <pubDate>Tue, 24 Mar 2026 14:09:12 +0000</pubDate>
+      <dc:creator>cv-editor</dc:creator>
+      <guid isPermaLink="false">https://www.estherhyhlikova.cv/?page_id=1001</guid>
+      <description></description>
+      <content:encoded><![CDATA[<!-- wp:group {"tagName":"section","anchor":"top","className":"section tone-pink","layout":{"type":"default"}} -->
+<section class="wp-block-group section tone-pink" id="top">
+<!-- wp:group {"className":"container hero","layout":{"type":"default"}} -->
+<div class="wp-block-group container hero">
+<!-- wp:group {"className":"title-block","layout":{"type":"default"}} -->
+<div class="wp-block-group title-block">
+<!-- wp:group {"className":"split-title","layout":{"type":"default"}} -->
+<div class="wp-block-group split-title">
+<!-- wp:heading {"level":1} -->
+<h1 class="wp-block-heading">ESTHER</h1>
+<!-- /wp:heading -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">HYHLÍKOVÁ</h2>
+<!-- /wp:heading -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Cultural Project Coordinator, Communications Specialist, Screenwriter &amp; Freelance Reporter</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"section-note"} -->
+<p class="section-note">Czech / Canadian</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons">
+<!-- wp:button {"className":"cv-page-link"} -->
+<div class="wp-block-button cv-page-link"><a class="wp-block-button__link wp-element-button" href="#contact">Get in touch</a></div>
+<!-- /wp:button -->
+</div>
+<!-- /wp:buttons -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"hero-meta","layout":{"type":"default"}} -->
+<div class="wp-block-group hero-meta">
+<!-- wp:group {"className":"meta-line","layout":{"type":"default"}} -->
+<div class="wp-block-group meta-line">
+<!-- wp:paragraph {"className":"small cv-label"} -->
+<p class="small cv-label">Email</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons">
+<!-- wp:button {"className":"cv-email cv-text-link"} -->
+<div class="wp-block-button cv-email cv-text-link"><a class="wp-block-button__link wp-element-button" href="mailto:estherhyhlikova@gmail.com">Reveal email</a></div>
+<!-- /wp:button -->
+</div>
+<!-- /wp:buttons -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"meta-line","layout":{"type":"default"}} -->
+<div class="wp-block-group meta-line">
+<!-- wp:paragraph {"className":"small cv-label"} -->
+<p class="small cv-label">Focus</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"cv-label"} -->
+<p class="cv-label">EU cultural programs, arts organizations, cross-border partnerships</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"meta-line","layout":{"type":"default"}} -->
+<div class="wp-block-group meta-line">
+<!-- wp:paragraph {"className":"small cv-label"} -->
+<p class="small cv-label">Availability</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"cv-label"} -->
+<p class="cv-label">Open to EU culture and arts coordination roles</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","anchor":"experience","className":"section","layout":{"type":"default"}} -->
+<section class="wp-block-group section" id="experience">
+<!-- wp:group {"className":"container","layout":{"type":"default"}} -->
+<div class="wp-block-group container">
+<!-- wp:group {"className":"section-header","layout":{"type":"default"}} -->
+<div class="wp-block-group section-header">
+<!-- wp:group {"layout":{"type":"default"}} -->
+<div class="wp-block-group">
+<!-- wp:paragraph {"className":"kicker cv-label"} -->
+<p class="kicker cv-label">Professional Experience</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Recent Roles</h2>
+<!-- /wp:heading -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:paragraph {"className":"section-note"} -->
+<p class="section-note">Cross-border collaboration, festival production, EU cultural programmes, editorial storytelling.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"subgrid","layout":{"type":"default"}} -->
+<div class="wp-block-group subgrid">
+<!-- wp:group {"layout":{"type":"default"}} -->
+<div class="wp-block-group">
+<!-- wp:paragraph {"className":"small"} -->
+<p class="small">Current Roles</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"className":"list-grid two-col","layout":{"type":"default"}} -->
+<div class="wp-block-group list-grid two-col">
+<!-- wp:group {"tagName":"article","className":"list-item","layout":{"type":"default"}} -->
+<article class="wp-block-group list-item">
+<!-- wp:paragraph {"className":"org cv-label"} -->
+<p class="org cv-label">TERÉN · Center for Experimental Theatre Brno</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"role cv-label"} -->
+<p class="role cv-label">Production &amp; Project Coordinator</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"time cv-label"} -->
+<p class="time cv-label">September 2025 – Present</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list">
+<!-- wp:list-item -->
+<li>Coordinated remote international collaborations and artist facilitation.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Managed cross-border partnerships, on-site workshops, and venue partners.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Supported curatorial development by coordinating creative teams and technical staff.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Oversaw communications, logistics, budgets, and promotional materials.</li>
+<!-- /wp:list-item -->
+</ul>
+<!-- /wp:list -->
+</article>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"article","className":"list-item","layout":{"type":"default"}} -->
+<article class="wp-block-group list-item">
+<!-- wp:paragraph {"className":"org cv-label"} -->
+<p class="org cv-label">PLÁCEK Festival of Young Theatre</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"role cv-label"} -->
+<p class="role cv-label">Project Coordinator &amp; Programme Dramaturge</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"time cv-label"} -->
+<p class="time cv-label">September 2024 – Present</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list">
+<!-- wp:list-item -->
+<li>Worked across programming, production, administration, and communications.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Curated interdisciplinary performances and workshops for 200+ attendees.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Coordinated bilateral artist exchanges and international co-productions.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Co-wrote EU grant proposals (Creative Europe, Erasmus+).</li>
+<!-- /wp:list-item -->
+</ul>
+<!-- /wp:list -->
+</article>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"layout":{"type":"default"}} -->
+<div class="wp-block-group">
+<!-- wp:paragraph {"className":"small"} -->
+<p class="small">Selected Experience</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"className":"list-grid two-col","layout":{"type":"default"}} -->
+<div class="wp-block-group list-grid two-col">
+<!-- wp:group {"tagName":"article","className":"list-item","layout":{"type":"default"}} -->
+<article class="wp-block-group list-item">
+<!-- wp:paragraph {"className":"org cv-label"} -->
+<p class="org cv-label">Perspectives — The Young Journalists Programme</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"role cv-label"} -->
+<p class="role cv-label">Programme Participant</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"time cv-label"} -->
+<p class="time cv-label">August 2025 – November 2025</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list">
+<!-- wp:list-item -->
+<li>Completed capacity-building training in Tallinn.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Researched and wrote articles with editorial mentorship.</li>
+<!-- /wp:list-item -->
+</ul>
+<!-- /wp:list -->
+</article>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"article","className":"list-item","layout":{"type":"default"}} -->
+<article class="wp-block-group list-item">
+<!-- wp:paragraph {"className":"org cv-label"} -->
+<p class="org cv-label">CUMEDIAE, Culture &amp; Media Agency (Brussels)</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"role cv-label"} -->
+<p class="role cv-label">Project Coordinator &amp; Communications Intern</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"time cv-label"} -->
+<p class="time cv-label">June 2024 – October 2024</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list">
+<!-- wp:list-item -->
+<li>Supported EU cultural projects and cross-country consortium collaboration.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Maintained databases, deliverables, timelines, and partner comms.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Created social media content and newsletter copy.</li>
+<!-- /wp:list-item -->
+</ul>
+<!-- /wp:list -->
+</article>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"article","className":"list-item","layout":{"type":"default"}} -->
+<article class="wp-block-group list-item">
+<!-- wp:paragraph {"className":"org cv-label"} -->
+<p class="org cv-label">iRozhlas.cz · Czech Radio Český Rozhlas</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"role cv-label"} -->
+<p class="role cv-label">Daily News Reporter</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"time cv-label"} -->
+<p class="time cv-label">May 2021 – December 2024</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list">
+<!-- wp:list-item -->
+<li>Produced daily and nightly news content under tight deadlines.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Conducted interviews and research for investigative stories.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Collaborated with editors, photographers, and multimedia teams.</li>
+<!-- /wp:list-item -->
+</ul>
+<!-- /wp:list -->
+</article>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"article","className":"list-item","layout":{"type":"default"}} -->
+<article class="wp-block-group list-item">
+<!-- wp:paragraph {"className":"org cv-label"} -->
+<p class="org cv-label">Additional Collaboration</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"role cv-label"} -->
+<p class="role cv-label">Freelance &amp; Cultural Projects</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"time cv-label"} -->
+<p class="time cv-label">Ongoing</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list">
+<!-- wp:list-item -->
+<li>Community engagement, festival communications, and editorial production.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>International partnerships and cultural programming support.</li>
+<!-- /wp:list-item -->
+</ul>
+<!-- /wp:list -->
+</article>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","anchor":"skills","className":"section tone-lavender","layout":{"type":"default"}} -->
+<section class="wp-block-group section tone-lavender" id="skills">
+<!-- wp:group {"className":"container","layout":{"type":"default"}} -->
+<div class="wp-block-group container">
+<!-- wp:group {"className":"section-header","layout":{"type":"default"}} -->
+<div class="wp-block-group section-header">
+<!-- wp:group {"layout":{"type":"default"}} -->
+<div class="wp-block-group">
+<!-- wp:paragraph {"className":"kicker cv-label"} -->
+<p class="kicker cv-label">Key Skills</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Languages &amp; Tools</h2>
+<!-- /wp:heading -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:paragraph {"className":"section-note"} -->
+<p class="section-note">A mix of cultural leadership, communications, and digital craft.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"columns","layout":{"type":"default"}} -->
+<div class="wp-block-group columns">
+<!-- wp:group {"className":"column","layout":{"type":"default"}} -->
+<div class="wp-block-group column">
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">Languages</h4>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list">
+<!-- wp:list-item -->
+<li>English (C2 – Native)</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Czech (C2 – Native)</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Russian (B1 – Intermediate)</li>
+<!-- /wp:list-item -->
+</ul>
+<!-- /wp:list -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"column","layout":{"type":"default"}} -->
+<div class="wp-block-group column">
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">Capabilities</h4>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list">
+<!-- wp:list-item -->
+<li>Cultural project coordination</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Communications strategy &amp; marketing</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>EU grant writing (Creative Europe, Erasmus+)</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Community engagement &amp; partnerships</li>
+<!-- /wp:list-item -->
+</ul>
+<!-- /wp:list -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"column","layout":{"type":"default"}} -->
+<div class="wp-block-group column">
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">Tools</h4>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list">
+<!-- wp:list-item -->
+<li>Reaper (audio editor)</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>DaVinci Resolve (video editor)</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Canva (visual content)</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Database &amp; digital asset management</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Driving license type B</li>
+<!-- /wp:list-item -->
+</ul>
+<!-- /wp:list -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","anchor":"education","className":"section tone-gray","layout":{"type":"default"}} -->
+<section class="wp-block-group section tone-gray" id="education">
+<!-- wp:group {"className":"container","layout":{"type":"default"}} -->
+<div class="wp-block-group container">
+<!-- wp:group {"className":"section-header","layout":{"type":"default"}} -->
+<div class="wp-block-group section-header">
+<!-- wp:group {"layout":{"type":"default"}} -->
+<div class="wp-block-group">
+<!-- wp:paragraph {"className":"kicker cv-label"} -->
+<p class="kicker cv-label">Education</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Academic Path</h2>
+<!-- /wp:heading -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:paragraph {"className":"section-note"} -->
+<p class="section-note">Interdisciplinary training in media, culture, and screenwriting.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"list-grid two-col","layout":{"type":"default"}} -->
+<div class="wp-block-group list-grid two-col">
+<!-- wp:group {"tagName":"article","className":"list-item","layout":{"type":"default"}} -->
+<article class="wp-block-group list-item">
+<!-- wp:paragraph {"className":"org cv-label"} -->
+<p class="org cv-label">Masaryk University</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"role cv-label"} -->
+<p class="role cv-label">Master’s Degree — Literature, Media and Culture Studies</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"time cv-label"} -->
+<p class="time cv-label">2023 – Present</p>
+<!-- /wp:paragraph -->
+</article>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"article","className":"list-item","layout":{"type":"default"}} -->
+<article class="wp-block-group list-item">
+<!-- wp:paragraph {"className":"org cv-label"} -->
+<p class="org cv-label">Janáček Academy of Performing Arts</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"role cv-label"} -->
+<p class="role cv-label">Art Bachelor’s — Radio and TV Screenwriting</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"time cv-label"} -->
+<p class="time cv-label">2023 – Present</p>
+<!-- /wp:paragraph -->
+</article>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"article","className":"list-item","layout":{"type":"default"}} -->
+<article class="wp-block-group list-item">
+<!-- wp:paragraph {"className":"org cv-label"} -->
+<p class="org cv-label">Masaryk University</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"role cv-label"} -->
+<p class="role cv-label">Dual Bachelor’s — Journalism &amp; Media Studies; Security &amp; Strategic Studies</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"time cv-label"} -->
+<p class="time cv-label">2019 – 2023</p>
+<!-- /wp:paragraph -->
+</article>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"article","className":"list-item","layout":{"type":"default"}} -->
+<article class="wp-block-group list-item">
+<!-- wp:paragraph {"className":"org cv-label"} -->
+<p class="org cv-label">Çanakkale Onsekiz Mart University</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"role cv-label"} -->
+<p class="role cv-label">Erasmus+ Exchange — Cinema, Television and Radio</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"time cv-label"} -->
+<p class="time cv-label">2021 – 2022</p>
+<!-- /wp:paragraph -->
+</article>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","anchor":"projects","className":"section tone-green","layout":{"type":"default"}} -->
+<section class="wp-block-group section tone-green" id="projects">
+<!-- wp:group {"className":"container","layout":{"type":"default"}} -->
+<div class="wp-block-group container">
+<!-- wp:group {"className":"section-header","layout":{"type":"default"}} -->
+<div class="wp-block-group section-header">
+<!-- wp:group {"layout":{"type":"default"}} -->
+<div class="wp-block-group">
+<!-- wp:paragraph {"className":"kicker cv-label"} -->
+<p class="kicker cv-label">Art Projects</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Selected Work</h2>
+<!-- /wp:heading -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:paragraph {"className":"section-note"} -->
+<p class="section-note">Writing, screen, audio, and performance across disciplines.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"list-grid two-col","layout":{"type":"default"}} -->
+<div class="wp-block-group list-grid two-col">
+<!-- wp:group {"tagName":"article","className":"list-item","layout":{"type":"default"}} -->
+<article class="wp-block-group list-item">
+<!-- wp:paragraph {"className":"org cv-label"} -->
+<p class="org cv-label">Literary Reportage</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"role cv-label"} -->
+<p class="role cv-label">Published Writing</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list">
+<!-- wp:list-item -->
+<li><a href="https://revueprostor.cz/proc-nebrecis-to-jsi-maminku-nemela-rada-na-co-me-pohrby-v-televizi-nepripravily" target="_blank" rel="noopener">“Why aren’t you crying? Didn’t you love your mom?”</a> — Revue Prostor, Nov 2025.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><a href="https://www.h7o.cz/casopis/14058-cislo-09-24" target="_blank" rel="noopener">“Karakalpakstan: Images from the Desert”</a> — Host Magazine, Nov 2024.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><a href="https://www.h7o.cz/casopis/13837-cislo-02-24" target="_blank" rel="noopener">“Inside a Turkish Toy Cemetery”</a> — Host Magazine, Feb 2024.</li>
+<!-- /wp:list-item -->
+</ul>
+<!-- /wp:list -->
+</article>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"article","className":"list-item","layout":{"type":"default"}} -->
+<article class="wp-block-group list-item">
+<!-- wp:paragraph {"className":"org cv-label"} -->
+<p class="org cv-label">Screenwriting</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"role cv-label"} -->
+<p class="role cv-label">Film &amp; TV</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list">
+<!-- wp:list-item -->
+<li>Feature film: “Red Lights Over White Fields” — graduate project in progress.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>TV series pilot: “Sudeten Sovereign State” — supported by The South Moravian Film Fund.</li>
+<!-- /wp:list-item -->
+</ul>
+<!-- /wp:list -->
+</article>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"article","className":"list-item","layout":{"type":"default"}} -->
+<article class="wp-block-group list-item">
+<!-- wp:paragraph {"className":"org cv-label"} -->
+<p class="org cv-label">Audiovisual Arts</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"role cv-label"} -->
+<p class="role cv-label">Documentary &amp; Audio</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list">
+<!-- wp:list-item -->
+<li>Verbeke (In Progress) — experimental short documentary, mixed-media collage.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Sirotenky (2024) — audio documentary about parental loss.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Captured by Diplomacy (2023) — audio documentary on the Cyprus dispute.</li>
+<!-- /wp:list-item -->
+</ul>
+<!-- /wp:list -->
+</article>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"article","className":"list-item","layout":{"type":"default"}} -->
+<article class="wp-block-group list-item">
+<!-- wp:paragraph {"className":"org cv-label"} -->
+<p class="org cv-label">Performing Arts</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"role cv-label"} -->
+<p class="role cv-label">Dramaturgy &amp; Performance</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list">
+<!-- wp:list-item -->
+<li>Survival Guide (2026) — immersive performance on interconnected crises.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>PLATZforma &amp; Venuše ve Švehlovce Pusť maso (2025) — dramaturgy of immersive performance.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Bernada Alba (2025) — dramaturgy of a graduate musical.</li>
+<!-- /wp:list-item -->
+</ul>
+<!-- /wp:list -->
+</article>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","anchor":"volunteer","className":"section","layout":{"type":"default"}} -->
+<section class="wp-block-group section" id="volunteer">
+<!-- wp:group {"className":"container","layout":{"type":"default"}} -->
+<div class="wp-block-group container">
+<!-- wp:group {"className":"section-header","layout":{"type":"default"}} -->
+<div class="wp-block-group section-header">
+<!-- wp:group {"layout":{"type":"default"}} -->
+<div class="wp-block-group">
+<!-- wp:paragraph {"className":"kicker cv-label"} -->
+<p class="kicker cv-label">Volunteer Experience</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Community &amp; Festivals</h2>
+<!-- /wp:heading -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:paragraph {"className":"section-note"} -->
+<p class="section-note">Long-term community involvement and international arts networks.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"list-grid two-col","layout":{"type":"default"}} -->
+<div class="wp-block-group list-grid two-col">
+<!-- wp:group {"tagName":"article","className":"list-item","layout":{"type":"default"}} -->
+<article class="wp-block-group list-item">
+<!-- wp:paragraph {"className":"org cv-label"} -->
+<p class="org cv-label">Abstrakt Solidarity Book Club</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"role cv-label"} -->
+<p class="role cv-label">European Solidarity Corps (ESC) Project</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"time cv-label"} -->
+<p class="time cv-label">January 2026 – December 2026</p>
+<!-- /wp:paragraph -->
+</article>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"article","className":"list-item","layout":{"type":"default"}} -->
+<article class="wp-block-group list-item">
+<!-- wp:paragraph {"className":"org cv-label"} -->
+<p class="org cv-label">Encounter — International Festival of Theatre Schools</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"role cv-label"} -->
+<p class="role cv-label">Artistic Director</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"time cv-label"} -->
+<p class="time cv-label">September 2024 – April 2025</p>
+<!-- /wp:paragraph -->
+</article>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"article","className":"list-item","layout":{"type":"default"}} -->
+<article class="wp-block-group list-item">
+<!-- wp:paragraph {"className":"org cv-label"} -->
+<p class="org cv-label">Ji.hlava International Documentary Film Festival</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"role cv-label"} -->
+<p class="role cv-label">Main Section Opus Bonum Student Jury</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"time cv-label"} -->
+<p class="time cv-label">October 2024</p>
+<!-- /wp:paragraph -->
+</article>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"article","className":"list-item","layout":{"type":"default"}} -->
+<article class="wp-block-group list-item">
+<!-- wp:paragraph {"className":"org cv-label"} -->
+<p class="org cv-label">Verbeke Contemporary Arts Gallery (BE)</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"role cv-label"} -->
+<p class="role cv-label">Cultural Collaboration</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"time cv-label"} -->
+<p class="time cv-label">Ongoing</p>
+<!-- /wp:paragraph -->
+</article>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"article","className":"list-item","layout":{"type":"default"}} -->
+<article class="wp-block-group list-item">
+<!-- wp:paragraph {"className":"org cv-label"} -->
+<p class="org cv-label">Mongolian Calligraphy &amp; Art Center (MN)</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"role cv-label"} -->
+<p class="role cv-label">Workaway</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"time cv-label"} -->
+<p class="time cv-label">August 2022 &amp; August 2026</p>
+<!-- /wp:paragraph -->
+</article>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"article","className":"list-item","layout":{"type":"default"}} -->
+<article class="wp-block-group list-item">
+<!-- wp:paragraph {"className":"org cv-label"} -->
+<p class="org cv-label">Prague Student Summit (CZ)</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"role cv-label"} -->
+<p class="role cv-label">Association for International Affairs</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"time cv-label"} -->
+<p class="time cv-label">September 2016 – May 2022</p>
+<!-- /wp:paragraph -->
+</article>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"article","className":"list-item","layout":{"type":"default"}} -->
+<article class="wp-block-group list-item">
+<!-- wp:paragraph {"className":"org cv-label"} -->
+<p class="org cv-label">SDG Gender Equality &amp; Women Empowerment (IND)</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"role cv-label"} -->
+<p class="role cv-label">AIESEC Leadership Development</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"time cv-label"} -->
+<p class="time cv-label">June 2019 – September 2019</p>
+<!-- /wp:paragraph -->
+</article>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","anchor":"contact","className":"section tone-pink","layout":{"type":"default"}} -->
+<section class="wp-block-group section tone-pink" id="contact">
+<!-- wp:group {"className":"container","layout":{"type":"default"}} -->
+<div class="wp-block-group container">
+<!-- wp:group {"className":"section-header","layout":{"type":"default"}} -->
+<div class="wp-block-group section-header">
+<!-- wp:group {"layout":{"type":"default"}} -->
+<div class="wp-block-group">
+<!-- wp:paragraph {"className":"kicker cv-label"} -->
+<p class="kicker cv-label">Contact</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Let’s Build Something Meaningful</h2>
+<!-- /wp:heading -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:paragraph {"className":"section-note"} -->
+<p class="section-note">Open to EU culture and arts organizations, editorial collaborations, and festival programming.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"columns","layout":{"type":"default"}} -->
+<div class="wp-block-group columns">
+<!-- wp:group {"className":"column","layout":{"type":"default"}} -->
+<div class="wp-block-group column">
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">Email</h4>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Click to reveal the email address.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons">
+<!-- wp:button {"className":"cv-email"} -->
+<div class="wp-block-button cv-email"><a class="wp-block-button__link wp-element-button" href="mailto:estherhyhlikova@gmail.com">Reveal email</a></div>
+<!-- /wp:button -->
+</div>
+<!-- /wp:buttons -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"column","layout":{"type":"default"}} -->
+<div class="wp-block-group column">
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">Portfolio</h4>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Selected projects, scripts, and production work.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons">
+<!-- wp:button {"className":"cv-page-link"} -->
+<div class="wp-block-button cv-page-link"><a class="wp-block-button__link wp-element-button" href="https://www.estherhyhlikova.cv/portfolio.html">View portfolio</a></div>
+<!-- /wp:button -->
+</div>
+<!-- /wp:buttons -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->]]></content:encoded>
+      <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+      <wp:post_id>1001</wp:post_id>
+      <wp:post_date>2026-03-24 14:09:12</wp:post_date>
+      <wp:post_date_gmt>2026-03-24 14:09:12</wp:post_date_gmt>
+      <wp:comment_status>closed</wp:comment_status>
+      <wp:ping_status>closed</wp:ping_status>
+      <wp:post_name>cv</wp:post_name>
+      <wp:status>draft</wp:status>
+      <wp:post_parent>0</wp:post_parent>
+      <wp:menu_order>0</wp:menu_order>
+      <wp:post_type>page</wp:post_type>
+      <wp:post_password></wp:post_password>
+      <wp:is_sticky>0</wp:is_sticky>
+      <wp:postmeta>
+        <wp:meta_key>_esther_cv_page</wp:meta_key>
+        <wp:meta_value>cv</wp:meta_value>
+      </wp:postmeta>
+    </item>
+    <item>
+      <title>Portfolio</title>
+      <link>https://www.estherhyhlikova.cv/portfolio.html</link>
+      <pubDate>Tue, 24 Mar 2026 14:09:12 +0000</pubDate>
+      <dc:creator>cv-editor</dc:creator>
+      <guid isPermaLink="false">https://www.estherhyhlikova.cv/?page_id=1002</guid>
+      <description></description>
+      <content:encoded><![CDATA[<!-- wp:group {"tagName":"section","className":"section tone-pink","layout":{"type":"default"}} -->
+<section class="wp-block-group section tone-pink">
+<!-- wp:group {"className":"container hero","layout":{"type":"default"}} -->
+<div class="wp-block-group container hero">
+<!-- wp:group {"className":"title-block","layout":{"type":"default"}} -->
+<div class="wp-block-group title-block">
+<!-- wp:group {"className":"split-title","layout":{"type":"default"}} -->
+<div class="wp-block-group split-title">
+<!-- wp:heading {"level":1} -->
+<h1 class="wp-block-heading">ESTHER</h1>
+<!-- /wp:heading -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">HYHLÍKOVÁ</h2>
+<!-- /wp:heading -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Cultural Project Coordinator, Communications Specialist, Screenwriter &amp; Freelance Reporter</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"section-note"} -->
+<p class="section-note">Czech / Canadian</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons">
+<!-- wp:button {"className":"cv-page-link"} -->
+<div class="wp-block-button cv-page-link"><a class="wp-block-button__link wp-element-button" href="https://www.estherhyhlikova.cv/index.html#contact">Get in touch</a></div>
+<!-- /wp:button -->
+</div>
+<!-- /wp:buttons -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"hero-meta","layout":{"type":"default"}} -->
+<div class="wp-block-group hero-meta">
+<!-- wp:group {"className":"meta-line","layout":{"type":"default"}} -->
+<div class="wp-block-group meta-line">
+<!-- wp:paragraph {"className":"small cv-label"} -->
+<p class="small cv-label">Email</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons">
+<!-- wp:button {"className":"cv-email cv-text-link"} -->
+<div class="wp-block-button cv-email cv-text-link"><a class="wp-block-button__link wp-element-button" href="mailto:estherhyhlikova@gmail.com">Reveal email</a></div>
+<!-- /wp:button -->
+</div>
+<!-- /wp:buttons -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"meta-line","layout":{"type":"default"}} -->
+<div class="wp-block-group meta-line">
+<!-- wp:paragraph {"className":"small cv-label"} -->
+<p class="small cv-label">Focus</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"cv-label"} -->
+<p class="cv-label">EU cultural programs, arts organizations, cross-border partnerships</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"meta-line","layout":{"type":"default"}} -->
+<div class="wp-block-group meta-line">
+<!-- wp:paragraph {"className":"small cv-label"} -->
+<p class="small cv-label">Availability</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"cv-label"} -->
+<p class="cv-label">Open to EU culture and arts coordination roles</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","className":"section tone-gray","layout":{"type":"default"}} -->
+<section class="wp-block-group section tone-gray">
+<!-- wp:group {"className":"container","layout":{"type":"default"}} -->
+<div class="wp-block-group container">
+<!-- wp:group {"className":"section-header","layout":{"type":"default"}} -->
+<div class="wp-block-group section-header">
+<!-- wp:group {"layout":{"type":"default"}} -->
+<div class="wp-block-group">
+<!-- wp:paragraph {"className":"kicker cv-label"} -->
+<p class="kicker cv-label">Writing</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Literary Reportage</h2>
+<!-- /wp:heading -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:paragraph {"className":"section-note"} -->
+<p class="section-note">Published narrative journalism with cultural and social focus.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"portfolio-grid","layout":{"type":"default"}} -->
+<div class="wp-block-group portfolio-grid">
+<!-- wp:group {"tagName":"article","className":"portfolio-card","layout":{"type":"default"}} -->
+<article class="wp-block-group portfolio-card">
+<!-- wp:paragraph {"className":"category cv-label"} -->
+<p class="category cv-label">Revue Prostor · Nov 2025</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading"><a href="https://revueprostor.cz/proc-nebrecis-to-jsi-maminku-nemela-rada-na-co-me-pohrby-v-televizi-nepripravily" target="_blank" rel="noopener">“Why aren’t you crying? Didn’t you love your mom?”</a></h4>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>What funerals on TV didn’t prepare me for — an intimate reportage on grief.</p>
+<!-- /wp:paragraph -->
+</article>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"article","className":"portfolio-card","layout":{"type":"default"}} -->
+<article class="wp-block-group portfolio-card">
+<!-- wp:paragraph {"className":"category cv-label"} -->
+<p class="category cv-label">Host Magazine · Nov 2024</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading"><a href="https://www.h7o.cz/casopis/14058-cislo-09-24" target="_blank" rel="noopener">“Karakalpakstan: Images from the Desert”</a></h4>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Reporting from the desert with a visual and political lens.</p>
+<!-- /wp:paragraph -->
+</article>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"article","className":"portfolio-card","layout":{"type":"default"}} -->
+<article class="wp-block-group portfolio-card">
+<!-- wp:paragraph {"className":"category cv-label"} -->
+<p class="category cv-label">Host Magazine · Feb 2024</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading"><a href="https://www.h7o.cz/casopis/13837-cislo-02-24" target="_blank" rel="noopener">“Inside a Turkish Toy Cemetery”</a></h4>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Travel reportage and human stories from the periphery.</p>
+<!-- /wp:paragraph -->
+</article>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","className":"section tone-green","layout":{"type":"default"}} -->
+<section class="wp-block-group section tone-green">
+<!-- wp:group {"className":"container","layout":{"type":"default"}} -->
+<div class="wp-block-group container">
+<!-- wp:group {"className":"section-header","layout":{"type":"default"}} -->
+<div class="wp-block-group section-header">
+<!-- wp:group {"layout":{"type":"default"}} -->
+<div class="wp-block-group">
+<!-- wp:paragraph {"className":"kicker cv-label"} -->
+<p class="kicker cv-label">Screenwriting</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Film &amp; Series</h2>
+<!-- /wp:heading -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:paragraph {"className":"section-note"} -->
+<p class="section-note">Narrative development for film and television.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"portfolio-grid","layout":{"type":"default"}} -->
+<div class="wp-block-group portfolio-grid">
+<!-- wp:group {"tagName":"article","className":"portfolio-card","layout":{"type":"default"}} -->
+<article class="wp-block-group portfolio-card">
+<!-- wp:paragraph {"className":"category cv-label"} -->
+<p class="category cv-label">Feature Film · In Progress</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">Red Lights Over White Fields</h4>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Contemporary Czech memoryscape of communist uranium labor camps.</p>
+<!-- /wp:paragraph -->
+</article>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"article","className":"portfolio-card","layout":{"type":"default"}} -->
+<article class="wp-block-group portfolio-card">
+<!-- wp:paragraph {"className":"category cv-label"} -->
+<p class="category cv-label">TV Series Pilot · Supported</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">Sudeten Sovereign State</h4>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Youth in borderland peripheries — supported by The South Moravian Film Fund.</p>
+<!-- /wp:paragraph -->
+</article>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","className":"section tone-pink","layout":{"type":"default"}} -->
+<section class="wp-block-group section tone-pink">
+<!-- wp:group {"className":"container","layout":{"type":"default"}} -->
+<div class="wp-block-group container">
+<!-- wp:group {"className":"section-header","layout":{"type":"default"}} -->
+<div class="wp-block-group section-header">
+<!-- wp:group {"layout":{"type":"default"}} -->
+<div class="wp-block-group">
+<!-- wp:paragraph {"className":"kicker cv-label"} -->
+<p class="kicker cv-label">Audiovisual Arts</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Documentary &amp; Audio</h2>
+<!-- /wp:heading -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:paragraph {"className":"section-note"} -->
+<p class="section-note">Audio documentary and experimental visual storytelling.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"portfolio-grid","layout":{"type":"default"}} -->
+<div class="wp-block-group portfolio-grid">
+<!-- wp:group {"tagName":"article","className":"portfolio-card","layout":{"type":"default"}} -->
+<article class="wp-block-group portfolio-card">
+<!-- wp:paragraph {"className":"category cv-label"} -->
+<p class="category cv-label">Experimental Documentary · In Progress</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">Verbeke</h4>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Mixed-media collage aesthetics exploring memory and place.</p>
+<!-- /wp:paragraph -->
+</article>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"article","className":"portfolio-card","layout":{"type":"default"}} -->
+<article class="wp-block-group portfolio-card">
+<!-- wp:paragraph {"className":"category cv-label"} -->
+<p class="category cv-label">Audio Documentary · 2024</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">Sirotenky</h4>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>An audio documentary on parental loss and resilience.</p>
+<!-- /wp:paragraph -->
+</article>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"article","className":"portfolio-card","layout":{"type":"default"}} -->
+<article class="wp-block-group portfolio-card">
+<!-- wp:paragraph {"className":"category cv-label"} -->
+<p class="category cv-label">Audio Documentary · 2023</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">Captured by Diplomacy</h4>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Explores the Cyprus dispute from the Turkish side.</p>
+<!-- /wp:paragraph -->
+</article>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","className":"section","layout":{"type":"default"}} -->
+<section class="wp-block-group section">
+<!-- wp:group {"className":"container","layout":{"type":"default"}} -->
+<div class="wp-block-group container">
+<!-- wp:group {"className":"section-header","layout":{"type":"default"}} -->
+<div class="wp-block-group section-header">
+<!-- wp:group {"layout":{"type":"default"}} -->
+<div class="wp-block-group">
+<!-- wp:paragraph {"className":"kicker cv-label"} -->
+<p class="kicker cv-label">Performing Arts</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Stage &amp; Dramaturgy</h2>
+<!-- /wp:heading -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:paragraph {"className":"section-note"} -->
+<p class="section-note">Immersive performances and graduate productions.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"portfolio-grid","layout":{"type":"default"}} -->
+<div class="wp-block-group portfolio-grid">
+<!-- wp:group {"tagName":"article","className":"portfolio-card","layout":{"type":"default"}} -->
+<article class="wp-block-group portfolio-card">
+<!-- wp:paragraph {"className":"category cv-label"} -->
+<p class="category cv-label">Performance · 2026</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">Survival Guide</h4>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Evening-length immersive performance on today’s interconnected crises.</p>
+<!-- /wp:paragraph -->
+</article>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"article","className":"portfolio-card","layout":{"type":"default"}} -->
+<article class="wp-block-group portfolio-card">
+<!-- wp:paragraph {"className":"category cv-label"} -->
+<p class="category cv-label">Performance · 2025</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">PLATZforma &amp; Venuše ve Švehlovce Pusť maso</h4>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Dramaturgy of immersive performance, Devised and Physical Theatre Department.</p>
+<!-- /wp:paragraph -->
+</article>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"article","className":"portfolio-card","layout":{"type":"default"}} -->
+<article class="wp-block-group portfolio-card">
+<!-- wp:paragraph {"className":"category cv-label"} -->
+<p class="category cv-label">Graduate Musical · 2025</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">Bernada Alba</h4>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Dramaturgy of a graduate musical, Musical Acting Department.</p>
+<!-- /wp:paragraph -->
+</article>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->]]></content:encoded>
+      <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+      <wp:post_id>1002</wp:post_id>
+      <wp:post_date>2026-03-24 14:09:12</wp:post_date>
+      <wp:post_date_gmt>2026-03-24 14:09:12</wp:post_date_gmt>
+      <wp:comment_status>closed</wp:comment_status>
+      <wp:ping_status>closed</wp:ping_status>
+      <wp:post_name>portfolio</wp:post_name>
+      <wp:status>draft</wp:status>
+      <wp:post_parent>0</wp:post_parent>
+      <wp:menu_order>0</wp:menu_order>
+      <wp:post_type>page</wp:post_type>
+      <wp:post_password></wp:post_password>
+      <wp:is_sticky>0</wp:is_sticky>
+      <wp:postmeta>
+        <wp:meta_key>_esther_cv_page</wp:meta_key>
+        <wp:meta_value>portfolio</wp:meta_value>
+      </wp:postmeta>
+    </item>
+  </channel>
+</rss>

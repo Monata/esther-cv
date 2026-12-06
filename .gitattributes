@@ -1,0 +1,6 @@
+/.gitattributes export-ignore
+/CNAME export-ignore
+/index.html export-ignore
+/portfolio.html export-ignore
+/blueprint.json export-ignore
+/downloads export-ignore
